@@ -1,0 +1,12 @@
+{
+  "project": "Vayapra Technology Website Transformation",
+  "source_archive": "Vayapra_Website_Transformation_Package.zip",
+  "expected_files": 39,
+  "documentation_files": 25,
+  "prototype_files": 13,
+  "notes": [
+    "Project specification and prototype only; not a production deployment.",
+    "Contact form in prototype is demonstration-only.",
+    "Verify client permissions, company metrics and contact details before publication."
+  ]
+}
